@@ -1,0 +1,15 @@
+.card {
+  height: 90px;
+  width: 135px;
+}
+
+.card-img-env {
+  width: 90%;
+  height: 60px;
+}
+
+.card-img-env img {
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+}

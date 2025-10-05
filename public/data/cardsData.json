@@ -1,0 +1,8 @@
+[
+  { "id": 1, "src": "/images/endurance2.jpg", "text": "endurance" },
+  { "id": 2, "src": "/images/hms_terror.jpg", "text": "hms_terror" },
+  { "id": 3, "src": "/images/mary_celeste.jpg", "text": "mary_celeste" },
+  { "id": 4, "src": "/images/san_jose.jpg", "text": "san_jose" },
+  { "id": 5, "src": "/images/santa_maria.jpg", "text": "santa_maria" },
+  { "id": 6, "src": "/images/vasa.jpg", "text": "vasa" }
+]
