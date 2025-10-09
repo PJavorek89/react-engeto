@@ -1,8 +1,71 @@
 [
-  { "id": 1, "src": "/images/endurance2.jpg", "text": "endurance" },
-  { "id": 2, "src": "/images/hms_terror.jpg", "text": "hms_terror" },
-  { "id": 3, "src": "/images/mary_celeste.jpg", "text": "mary_celeste" },
-  { "id": 4, "src": "/images/san_jose.jpg", "text": "san_jose" },
-  { "id": 5, "src": "/images/santa_maria.jpg", "text": "santa_maria" },
-  { "id": 6, "src": "/images/vasa.jpg", "text": "vasa" }
+  {
+    "id": 1,
+    "src": "/images/endurance2.jpg",
+    "text": [
+      "Loď Endurance byla polární loď,",
+      " kterou používal britský badatel Ernest Shackleton při své expedici na Antarktidu v letech 1914–1917.",
+      " Jejím cílem bylo přejít celý antarktický kontinent, ",
+      "ale loď uvízla v plovoucím ledu Weddellova moře a byla nakonec rozlámána ledem a potopena."
+    ]
+  },
+  {
+    "id": 2,
+    "src": "/images/hms_terror.jpg",
+    "text": [
+      "HMS Terror byla britská válečná loď přestavěná na polární výpravy.",
+      " Účastnila se několika expedic, včetně Antarktické expedice Jamese Clarka Rossa (1839–1843).",
+      " Nejslavnější je její účast ve Franklinově expedici (1845–1848) při hledání Severozápadního průjezdu.",
+      " Loď se spolu s HMS Erebus a posádkou ztratila v arktickém ledu.",
+      " Dlouho zůstávala pohřešovaná a její vrak byl nalezen až v roce 2016."
+    ]
+  },
+  {
+    "id": 3,
+    "src": "/images/mary_celeste.jpg",
+    "text": [
+      "Mary Celeste byla americká obchodní loď z 19. století.",
+      " V roce 1872 byla nalezena opuštěná v Atlantském oceánu, přestože byla plně funkční a zásoby byly téměř nedotčené.",
+      " Posádka zmizela beze stopy, což vedlo k mnoha teoriím a záhadám.",
+      "Loď nebyla poškozená a zůstala na vodě, tato záhada nebyla nikdy vysvětlena."
+    ]
+  },
+  {
+    "id": 4,
+    "src": "/images/san_jose.jpg",
+    "text": [
+      "San José byla španělská válečná loď z 17. století, která se proslavila jako Svatý grál mezi vraky lodí. ",
+      " V roce 1708 byla potopena britskou flotilou během bitvy u Wagerovy akce u pobřeží Kolumbie. ",
+      " Loď vezla přes 200 tun zlata, stříbra a smaragdů, jejichž hodnota se dnes odhaduje na 16–20 miliard dolarů.",
+      " Po staletích byla v roce 2015 vrak objeven kolumbijským námořnictvem ve více než 600metrové hloubce u Cartagena de Indias.",
+      "Identifikace byla potvrzena nálezy zlatých mincí z roku 1707, čínského porcelánu a bronzu s delfíny, ",
+      "což jsou charakteristické znaky San José. Objev vyvolal mezinárodní právní spory o vlastnictví, ",
+      "do kterých se zapojily Kolumbie, Španělsko, Bolívie a firma Sea Search Armada. V roce 2024 Kolumbie zahájila první fázi",
+      " vyzvedávání vraku s cílem chránit kulturní dědictví a provést vědecký výzkum."
+    ]
+  },
+  {
+    "id": 5,
+    "src": "/images/santa_maria.jpg",
+    "text": [
+      "Santa María byla vlajková loď Kryštofa Kolumba při jeho první cestě do Nového světa v roce 1492.",
+      " Byla to karavela střední velikosti, určená pro dlouhé plavby přes oceán.",
+      " Spolu s Ninou a Pintou tvořila flotilu, která objevila Karibské ostrovy.",
+      " Během cesty byla loď poškozena a nakonec ztroskotala u pobřeží dnešní Haiti.",
+      " Posádka se musela zachránit na blízkém pobřeží, ale expedice pokračovala na menších lodích."
+    ]
+  },
+  {
+    "id": 6,
+    "src": "/images/vasa.jpg",
+    "text": [
+      "Vasa byla švédská válečná loď ze 17. století, postavená roku 1628.",
+      " Byla vybavena 74 děly a měla ukázat švédskou vojenskou sílu na Baltu.",
+      " Loď se však ihned po vyplutí potopila v přístavu Stockholm.",
+      " Příčinou byla špatná konstrukce a špatné vyvážení instalovaných děl.",
+      " Vrak zůstal více než 300 let pohřbený v bahnitém dně přístavu, což chránilo dřevo a umožnilo jeho téměř kompletní zachování.",
+      " V roce 1961 byla loď vyzdvižena a restaurována.",
+      " Dnes je Vasa muzeálním exponátem, který přitahuje tisíce návštěvníků a ukazuje technologii a život 17. století."
+    ]
+  }
 ]

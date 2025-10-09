@@ -1,27 +1,22 @@
 import { useState } from "react";
 import ApiForm from "../ApiForm/ApiForm";
 import ApiQRImage from "../ApiQRImage/ApiQRImage";
+import "./ApiQRGenerator.css";
 
 //je treba definovat objekt se kterym budu pracovat
 export interface QRValue {
   data: string;
-  size: number;
   color: string;
 }
-
-//do ApiForm budu zasilat jako props: objekt + metodu setObjekt
-//do ApiQRImage budu zasilat jen props: objekt
 
 const ApiQRGenerator: React.FC = () => {
   const [qrObject, setQrObject] = useState<QRValue>({
     data: "",
-    size: 0,
     color: "255-255-255",
   });
   const [urlValue, setUrlValue] = useState<String>("");
 
   const generateSrcImage = (): void => {
-    //setQrCodeColor(qrObject.color);
     let color: string = "";
     switch (qrObject.color) {
       case "red":
@@ -47,15 +42,15 @@ const ApiQRGenerator: React.FC = () => {
   };
 
   return (
-    <div>
-      <div>
+    <div className="apiQRGenerator">
+      <div className="apiQRGenerator-child">
         <ApiForm
           qrValueProp={qrObject}
           methodProps={setQrObject}
           generateUrlForImg={generateSrcImage}
         />
       </div>
-      <div>
+      <div className="apiQRGenerator-child">
         <ApiQRImage urlToGenerate={urlValue} />
       </div>
     </div>

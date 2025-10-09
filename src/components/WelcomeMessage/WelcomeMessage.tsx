@@ -12,7 +12,8 @@ const WelcomeMessage: React.FC = () => {
 
   return (
     <div className="welcome-message">
-      {greetingMessage}, pro další zajímavost načtěte stránku
+      <div>{greetingMessage}</div>
+      <div>pro další zajímavost načtěte stránku</div>
     </div>
   );
 };

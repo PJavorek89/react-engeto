@@ -1,5 +1,5 @@
 import type React from "react";
-import { useState } from "react";
+import "./ApiQRImage.css";
 
 interface ApiQRImageProps {
   urlToGenerate: String;
@@ -12,7 +12,7 @@ const ApiQRImage: React.FC<ApiQRImageProps> = ({ urlToGenerate }) => {
       {urlToGenerate ? (
         <img src={urlToGenerate.toString()} alt="QR Code" />
       ) : (
-        <p>No QR code generated yet.</p>
+        <p className="apiQRImage">No QR code generated yet.</p>
       )}
     </div>
   );

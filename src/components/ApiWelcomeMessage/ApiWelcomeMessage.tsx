@@ -4,8 +4,8 @@ const ApiWelcomeMessage = () => {
   const welcomeText: string = "Vítejte na API genrátor";
   const howTo: string = `
   Pro generováni qr kodu postupujte následovně:
-  1) Zadejte velikost v pixelech
-  2) Do kolonky data zadejte text nebo URL adresy kterou chete vygenerovat`;
+  1) Do kolonky data zadejte text nebo URL adresy kterou chete vygenerovat
+  2) Vyberte barvu pro QR kod`;
 
   return (
     <div>

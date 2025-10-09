@@ -9,6 +9,13 @@
 }
 
 .test {
-  /*color: white;
-  background-color: black; */
+  background-color: red;
+}
+
+.header-container {
+  background-color: orange;
+}
+
+.app-container {
+  background-color: yellow;
 }

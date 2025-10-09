@@ -16,15 +16,19 @@ const App = () => {
     <div className="test">
       <Provider store={store}>
         <BrowserRouter>
-          <ErrorBoundary FallbackComponent={FallbackErrorPage}>
+          <div className="header-container">
             <Header />
-            <Routes>
-              <Route path="/" element={<Main />}></Route>
-              <Route path="/apipage" element={<ApiPage />}></Route>
-              <Route path="*" element={<Error404 />}></Route>
-              <Route path="/error" element={<ErrorPage />}></Route>
-              <Route path="/errorpage" element={<TestError />}></Route>
-            </Routes>
+          </div>
+          <ErrorBoundary FallbackComponent={FallbackErrorPage}>
+            <div className="app-container">
+              <Routes>
+                <Route path="/" element={<Main />}></Route>
+                <Route path="/apipage" element={<ApiPage />}></Route>
+                <Route path="*" element={<Error404 />}></Route>
+                <Route path="/error" element={<ErrorPage />}></Route>
+                <Route path="/errorpage" element={<TestError />}></Route>
+              </Routes>
+            </div>
           </ErrorBoundary>
         </BrowserRouter>
       </Provider>

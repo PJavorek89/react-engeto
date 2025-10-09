@@ -1,5 +1,6 @@
 import React from "react";
 import type { QRValue } from "../ApiQRGenerator/ApiQRGenerator";
+import "./ApiForm.css";
 
 interface qrValueProps {
   qrValueProp: QRValue;
@@ -9,7 +10,6 @@ interface qrValueProps {
 
 const initalQRValue: QRValue = {
   data: "",
-  size: 0,
   color: "",
 };
 
@@ -27,8 +27,6 @@ const ApiForm: React.FC<qrValueProps> = ({
       switch (name) {
         case "data":
           return { ...current, data: value };
-        case "size":
-          return { ...current, size: parseInt(value) };
         case "color":
           return { ...current, color: value };
         default:
@@ -43,36 +41,28 @@ const ApiForm: React.FC<qrValueProps> = ({
     methodProps(initalQRValue);
   };
 
-  //bude mo6no odstranit
-  const showValue = () => {
-    console.log(qrValueProp.data);
-    console.log(qrValueProp.size);
-    console.log(qrValueProp.color);
-  };
   return (
     <div>
-      <form onSubmit={submitValue}>
+      <form onSubmit={submitValue} className="apiForm">
         <input
           type="text"
           name="data"
           value={qrValueProp.data}
           onChange={handleChange}
         ></input>
-        <input
-          type="number"
-          name="size"
-          value={qrValueProp.size}
+        <select
+          name="color"
+          value={qrValueProp.color}
           onChange={handleChange}
-        ></input>
-        <select name="color" value={qrValueProp.color} onChange={handleChange}>
+          className="selectColor"
+        >
           <option value="init">choose</option>
           <option value="red">red</option>
           <option value="blue">blue</option>
           <option value="green">green</option>
         </select>
-        <button>submit button</button>
+        <button>Generate QR</button>
       </form>
-      <button onClick={showValue}>Show value</button>
     </div>
   );
 };

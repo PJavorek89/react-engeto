@@ -1,0 +1,12 @@
+.apiQRGenerator {
+  display: flex;
+  justify-content: space-around;
+}
+
+.apiQRGenerator-child {
+  text-align: center;
+
+  width: 150px;
+  height: 150px;
+  border: 1px solid black;
+}

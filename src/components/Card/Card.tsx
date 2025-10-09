@@ -8,12 +8,10 @@ type CardProps = {
 const Card: React.FC<CardProps> = ({ cardProps }) => {
   return (
     <div className="card">
-      <div>
-        <div className="card-img-env">
-          <img src={cardProps.src} alt={cardProps.src} />
-        </div>
-        <div>{cardProps.text}</div>
+      <div className="card-img-env">
+        <img src={cardProps.src} alt={cardProps.src} />
       </div>
+      <div>{cardProps.text}</div>
     </div>
   );
 };
