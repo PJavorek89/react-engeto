@@ -14,10 +14,8 @@ interface CardState {
   status: "idle" | "loading" | "succeeded" | "failed";
 }
 
-//pocatecni stav
 const initialState: CardState = { cards: [], status: "idle" };
 
-//asyncThunk
 export const fetchCards = createAsyncThunk<CardType[]>(
   "cards/fetchCards",
   async (_, { dispatch, rejectWithValue }) => {
@@ -31,15 +29,10 @@ export const fetchCards = createAsyncThunk<CardType[]>(
   }
 );
 
-//slice
 const cardSlice = createSlice({
   name: "cards",
   initialState,
-  reducers: {
-    addCard: (state, action: PayloadAction<CardType>) => {
-      state.cards.push(action.payload);
-    },
-  },
+  reducers: {},
   extraReducers: (builder) => {
     builder
       .addCase(fetchCards.pending, (state) => {
@@ -58,5 +51,4 @@ const cardSlice = createSlice({
   },
 });
 
-export const { addCard } = cardSlice.actions;
 export default cardSlice.reducer;

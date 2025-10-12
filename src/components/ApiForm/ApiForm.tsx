@@ -14,7 +14,6 @@ const initalQRValue: QRValue = {
   color: "",
 };
 
-//nejspise bude treba odstranit i size a nastavit default size 150x150
 const ApiForm: React.FC<qrValueProps> = ({
   qrValueProp,
   methodProps,

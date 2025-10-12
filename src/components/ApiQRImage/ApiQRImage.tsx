@@ -6,7 +6,6 @@ interface ApiQRImageProps {
 }
 
 const ApiQRImage: React.FC<ApiQRImageProps> = ({ urlToGenerate }) => {
-  console.log("urlToGenerate v ApiQRImage: " + urlToGenerate);
   return (
     <div>
       {urlToGenerate ? (
