@@ -9,11 +9,10 @@ import "./App.css";
 import Error404 from "./pages/Error404.tsx";
 import FallbackErrorPage from "./pages/FallbackErrorPage.tsx";
 import { ErrorBoundary } from "react-error-boundary";
-import TestError from "./pages/TestError.tsx";
 
 const App = () => {
   return (
-    <div className="test">
+    <div>
       <Provider store={store}>
         <BrowserRouter>
           <div className="header-container">
@@ -26,7 +25,6 @@ const App = () => {
                 <Route path="/apipage" element={<ApiPage />}></Route>
                 <Route path="*" element={<Error404 />}></Route>
                 <Route path="/error" element={<ErrorPage />}></Route>
-                <Route path="/errorpage" element={<TestError />}></Route>
               </Routes>
             </div>
           </ErrorBoundary>

@@ -1,5 +1,7 @@
 import React from "react";
 import type { InfoItemsType } from "../../data/infotabItems";
+import "../../App.css";
+import "./ButtonInfotab.css";
 
 type ButtonTypeprops = {
   labels: InfoItemsType[];
@@ -8,9 +10,13 @@ type ButtonTypeprops = {
 
 const ButtonInfotab: React.FC<ButtonTypeprops> = ({ labels, onSelect }) => {
   return (
-    <div>
+    <div className="buttonInfoTab">
       {labels.map((item, index) => (
-        <button key={index} onClick={() => onSelect(item.label)}>
+        <button
+          className="buttonInfoTab-buttons"
+          key={index}
+          onClick={() => onSelect(item.label)}
+        >
           {item.label}
         </button>
       ))}

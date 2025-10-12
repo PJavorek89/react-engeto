@@ -31,8 +31,8 @@ const CardList = () => {
 
   return (
     <div className="card-list">
-      <div>Slavné lodě</div>
-      <div className="cards">
+      <div className="card-list-title">Slavné lodě</div>
+      <div className="card-list-cards">
         {cards?.map((card, index) => {
           return (
             <div key={index}>

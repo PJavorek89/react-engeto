@@ -8,6 +8,7 @@ const greetingText: string[] = [
   `Postava Kurta Darlinga ze hry "Pale Beyond" byla inspirována skutečným artickým průzkumníkem a dánským\
    spisovatelem Peterem Freuchenem, který měřil okolo 2 metrů a byl znám svou schopností přežít velmi nehostinné podmínky.`,
   `V knize "Terror" jsou předobrazem skutečné lodě, HMS Terror a HMS Erebus, které se účastnily Franklinovy expedice`,
+  `Hra "Man of Medan" se odehrává na lodi SS Ourang Medan, jejíž existence nebyla nikdy oficiálně potvrzena a která se občas nazývá moderní Bludný Holanďan.`,
 ];
 
 export default greetingText;

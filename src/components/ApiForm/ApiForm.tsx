@@ -1,5 +1,6 @@
 import React from "react";
 import type { QRValue } from "../ApiQRGenerator/ApiQRGenerator";
+import "../../App.css";
 import "./ApiForm.css";
 
 interface qrValueProps {
@@ -42,9 +43,10 @@ const ApiForm: React.FC<qrValueProps> = ({
   };
 
   return (
-    <div>
+    <div className="form">
       <form onSubmit={submitValue} className="apiForm">
         <input
+          className="textInput"
           type="text"
           name="data"
           value={qrValueProp.data}
@@ -56,12 +58,15 @@ const ApiForm: React.FC<qrValueProps> = ({
           onChange={handleChange}
           className="selectColor"
         >
-          <option value="init">choose</option>
+          <option value="init" disabled hidden>
+            choose color
+          </option>
+          <option value="black">black</option>
           <option value="red">red</option>
           <option value="blue">blue</option>
           <option value="green">green</option>
         </select>
-        <button>Generate QR</button>
+        <button className="api-submit-button">Generate QR</button>
       </form>
     </div>
   );

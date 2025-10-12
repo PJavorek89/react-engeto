@@ -1,4 +1,6 @@
 import type { InfoItemsType } from "../../data/infotabItems";
+import "../../App.css";
+import "./TextInfotab.css";
 
 type TextInfoTabProps = {
   choosedLabel: string | null;
@@ -12,7 +14,7 @@ const TextInfotab: React.FC<TextInfoTabProps> = ({
   const selectedText: InfoItemsType = textData.find(
     (item) => item.label === choosedLabel
   ) as InfoItemsType;
-  return <div>{selectedText.text}</div>;
+  return <div className="textInfoTab">{selectedText.text}</div>;
 };
 
 export default TextInfotab;

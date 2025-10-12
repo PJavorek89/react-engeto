@@ -4,9 +4,25 @@
   gap: 2px;
   padding-top: 40px;
   padding-bottom: 40px;
-  background-color: blue;
+}
+
+.form {
+  background-color: var(--card-bgcolor);
+}
+
+.textInput {
+  color: var(--text-black-color);
 }
 
 .selectColor {
   text-align: center;
+  color: var(--text-black-color);
+}
+
+.selectColor option {
+  color: var(--text-black-color);
+}
+
+.api-submit-button {
+  color: var(--text-black-color);
 }

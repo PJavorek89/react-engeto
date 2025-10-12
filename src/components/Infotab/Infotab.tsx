@@ -2,6 +2,7 @@ import { useState } from "react";
 import ButtonInfotab from "../ButtonInfotab/ButtonInfotab";
 import TextInfotab from "../TextInfotab/TextInfotab";
 import { infotabItems } from "../../data/infotabItems";
+import "./Infotab.css";
 
 const Infotab: React.FC = () => {
   const [selectedLabel, setSelectedLabel] = useState<string | null>(
@@ -9,13 +10,9 @@ const Infotab: React.FC = () => {
   );
 
   return (
-    <div>
-      <div>
-        <ButtonInfotab labels={infotabItems} onSelect={setSelectedLabel} />
-      </div>
-      <div>
-        <TextInfotab choosedLabel={selectedLabel} textData={infotabItems} />
-      </div>
+    <div className="infotab">
+      <ButtonInfotab labels={infotabItems} onSelect={setSelectedLabel} />
+      <TextInfotab choosedLabel={selectedLabel} textData={infotabItems} />
     </div>
   );
 };

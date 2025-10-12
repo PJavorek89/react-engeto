@@ -4,6 +4,8 @@
   overflow-y: auto;
   padding: 7px;
   border: 2px solid black;
+  background-color: var(--card-bgcolor);
+  color: var(--text-white-color);
 }
 
 .card-img-env {
@@ -16,4 +18,8 @@
   object-fit: contain;
   width: 100%;
   height: 100%;
+}
+
+.card-text {
+  margin-top: 5px;
 }

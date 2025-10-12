@@ -1,0 +1,14 @@
+.buttonInfoTab {
+  display: flex;
+  justify-content: center;
+  min-width: 400px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.buttonInfoTab-buttons {
+  color: var(--text-black-color);
+  width: 150px;
+  margin: 0 3px;
+  padding: 2px 4px;
+}

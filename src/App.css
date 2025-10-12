@@ -1,21 +1,34 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-  font-family: Roboto, "sans-serif";
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: var(--text-white-color);
 }
 
-.test {
-  background-color: red;
+:root {
+  --text-white-color: #ffffffcb;
+  --text-black-color: #000000;
+  --primary-color: #305a99;
+  --secondary-color: #163f4f;
+  --app-color: #48a89365;
+  --card-bgcolor: #071a2196;
+}
+
+#root {
+  text-align: center;
+  font-family: Roboto, "sans-serif";
+  background-color: var(--secondary-color);
+  height: 100vh;
+  min-width: 400px;
 }
 
 .header-container {
-  background-color: orange;
+  background-color: var(--primary-color);
 }
 
 .app-container {
-  background-color: yellow;
+  background-color: var(--app-color);
+  min-height: 85vh;
 }

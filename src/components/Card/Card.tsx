@@ -1,4 +1,5 @@
 import type { CardType } from "../../state/Slice/CardSlice";
+import "../../App.css";
 import "./Card.css";
 
 type CardProps = {
@@ -11,7 +12,7 @@ const Card: React.FC<CardProps> = ({ cardProps }) => {
       <div className="card-img-env">
         <img src={cardProps.src} alt={cardProps.src} />
       </div>
-      <div>{cardProps.text}</div>
+      <div className="card-text">{cardProps.text}</div>
     </div>
   );
 };

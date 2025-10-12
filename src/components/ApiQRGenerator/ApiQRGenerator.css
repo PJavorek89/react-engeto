@@ -5,8 +5,9 @@
 
 .apiQRGenerator-child {
   text-align: center;
-
   width: 150px;
   height: 150px;
   border: 1px solid black;
+  background-color: var(--card-bgcolor);
+  color: var(--text-black-color);
 }

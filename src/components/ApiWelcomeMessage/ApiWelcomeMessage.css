@@ -1,3 +1,10 @@
+.apiWelcomeMessage {
+  text-align: center;
+  padding: 20px;
+  color: var(--text-black-color);
+}
+
 .howTo {
   white-space: pre-line;
+  margin: 25px auto;
 }

@@ -1,0 +1,8 @@
+.textInfoTab {
+  border: 1px solid #ccc;
+  background-color: var(--card-bgcolor);
+  width: 95%;
+  height: 120px;
+  overflow-y: auto;
+  padding: 5px;
+}

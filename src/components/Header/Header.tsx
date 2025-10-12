@@ -1,17 +1,15 @@
 import { Link } from "react-router-dom";
+import "../../App.css";
 import "./Header.css";
 
 const Header = () => {
   return (
     <div className="header">
-      <div>
+      <div className="header-button">
         <Link to="/">Domovská stránka</Link>
       </div>
-      <div>
+      <div className="header-button">
         <Link to="/apipage">API</Link>
-      </div>
-      <div>
-        <Link to="/errorpage">Neexistující stránka</Link>
       </div>
     </div>
   );

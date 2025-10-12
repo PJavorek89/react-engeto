@@ -8,7 +8,7 @@ const ApiWelcomeMessage = () => {
   2) Vyberte barvu pro QR kod`;
 
   return (
-    <div>
+    <div className="apiWelcomeMessage">
       <div>{welcomeText}</div>
       <div className="howTo">{howTo}</div>
     </div>
